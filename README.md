@@ -60,32 +60,6 @@ Main processing stages:
 5. Execute analytical SQL queries.
 6. Refresh Power BI dashboards to reflect updated inventory information.
 
-## Analytical Business Questions
-
-Three analytical SQL queries were developed and executed in PostgreSQL.
-
-### 1. Stockout, Reorder and Overstock Analysis
-
-Identifies warehouses and medicines with stockout risk, below-reorder stock, healthy stock, and overstock conditions.
-
-**Key result:** 216 stockout lots with 2,029,720 suggested replenishment packs.
-
-### 2. Expiry Risk Analysis
-
-Calculates inventory quantities and financial risk across three expiry windows:
-
-- 0–30 days
-- 31–60 days
-- 61–90 days
-
-**Key result:** New England Cold Chain Hub shows the highest expiry risk value across the three windows.
-
-### 3. FEFO Compliance Analysis
-
-Evaluates First Expired, First Out (FEFO) compliance across all six warehouses.
-
-**Key result:** Southern Distribution Center has the highest compliance at 96.50%, while Southeast Distribution Center has the lowest at 96.26%.
-
 ## Dashboard and Monitoring
 
 The Phase 2 solution supports inventory analysis through Power BI and pipeline monitoring through Grafana.
