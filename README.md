@@ -116,7 +116,7 @@ Inventory fact table validation includes checks for duplicate inventory snapshot
 
 The Phase 2 Inventory and Replenishment Data Mart provides an analytical foundation for pharmaceutical inventory management.
 
-##Demo Video link :
+## Demo Video link :
 https://drive.google.com/file/d/1DW-eeHiJBFkvgdjO3367YPHC2WQJbENp/view?usp=sharing
 
 
