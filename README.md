@@ -116,7 +116,10 @@ Inventory fact table validation includes checks for duplicate inventory snapshot
 
 The Phase 2 Inventory and Replenishment Data Mart provides an analytical foundation for pharmaceutical inventory management.
 
-By combining automated data engineering, dimensional modelling, SQL analytics, and BI dashboards, the solution helps stakeholders identify stock shortages, manage expiry exposure, and monitor warehouse inventory rotation practices.
+##Demo Video link :
+https://drive.google.com/file/d/1DW-eeHiJBFkvgdjO3367YPHC2WQJbENp/view?usp=sharing
+
+
 
 **Project:** Data Analytics and Warehousing – Fall 2026  
 **Phase:** 2 – Inventory, Expiry & Replenishment Data Mart
